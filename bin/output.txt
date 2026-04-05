@@ -1,0 +1,567 @@
+successfully added Accused 1
+successfully added Accused 2
+successfully added Accused 3
+successfully added Accused 4
+successfully added Accused 5
+successfully added Accused 6
+successfully added Accused 7
+Accused details: Accused [id =7, FirstName=Laura, LastName=Neal, BirthDate=Sun Dec 13 00:00:00 IST 1998, Address=289  German Colony, PhoneNumber=001-403-137-9978x0498, Email=stevechandler@marks.com, Gender=F ,job=Jewellery designer]
+successfully added Accused 8
+successfully added Accused 9
+successfully added Accused 10
+successfully added Accused 11
+successfully added Accused 12
+successfully added Accused 13
+successfully added Accused 14
+successfully added Accused 15
+successfully added Accused 16
+successfully added Accused 17
+successfully added Accused 18
+successfully added Accused 19
+successfully added Accused 20
+successfully added Accused 21
+successfully added Accused 22
+successfully added Accused 23
+successfully added Accused 24
+successfully added Accused 25
+successfully added judge 26
+successfully added judge 27
+successfully added judge 28
+successfully added judge 29
+successfully added judge 30
+successfully added judge 31
+successfully added judge 32
+successfully added judge 33
+successfully added judge 34
+successfully added judge 35
+successfully added judge 36
+successfully added judge 37
+successfully added judge 38
+successfully added judge 39
+successfully added judge 40
+successfully added judge 41
+successfully added judge 42
+successfully added judge 43
+successfully added judge 44
+successfully added judge 45
+successfully added judge 46
+successfully added judge 47
+successfully added judge 48
+successfully added judge 49
+successfully added judge 50
+successfully added employee 51
+successfully added employee 52
+successfully added employee 53
+successfully added employee 54
+successfully added employee 55
+successfully added employee 56
+successfully added employee 57
+successfully added employee 58
+successfully added employee 59
+successfully added employee 60
+successfully added employee 61
+successfully added employee 62
+successfully added employee 63
+successfully added employee 64
+successfully added employee 65
+successfully added employee 66
+successfully added employee 67
+successfully added employee 68
+successfully added employee 69
+successfully added employee 70
+successfully added employee 71
+successfully added employee 72
+successfully added employee 73
+successfully added employee 74
+successfully added employee 75
+successfully added lawyer 76
+successfully added lawyer 77
+successfully added lawyer 78
+successfully added lawyer 79
+successfully added lawyer 80
+successfully added lawyer 81
+lawyer details: Lawyer [id =81, FirstName=Cynthia, LastName=Byrd, BirthDate=Thu Apr 30 00:00:00 IDT 1998, Address=289  German Colony, PhoneNumber=641.306.7539x6346, Email=leenathaniel@gmail.com, Gender=FlicenseNumber= 7660, salary=56227.84]
+successfully added lawyer 82
+successfully added lawyer 83
+successfully added lawyer 84
+successfully added lawyer 85
+successfully added lawyer 86
+successfully added lawyer 87
+successfully added lawyer 88
+successfully added lawyer 89
+successfully added lawyer 90
+successfully added lawyer 91
+successfully added lawyer 92
+successfully added lawyer 93
+successfully added lawyer 94
+successfully added lawyer 95
+successfully added lawyer 96
+successfully added lawyer 97
+successfully added lawyer 98
+successfully added lawyer 99
+successfully added department 100
+successfully added department 101
+successfully added department 102
+successfully added department 103
+successfully added department 104
+successfully added department 105
+successfully added department 106
+successfully added department 107
+successfully added department 108
+successfully added department 109
+successfully added Judge 26 to Department 100
+successfully added Judge 27 to Department 101
+successfully added Judge 28 to Department 102
+successfully added Judge 29 to Department 103
+successfully added Judge 30 to Department 104
+successfully added Judge 31 to Department 105
+successfully added Judge 32 to Department 106
+successfully added Judge 33 to Department 107
+successfully added Judge 34 to Department 108
+successfully added Judge 35 to Department 109
+successfully added Judge 36 to Department 100
+successfully added Judge 37 to Department 101
+successfully added Judge 38 to Department 102
+successfully added Judge 39 to Department 103
+successfully added Judge 40 to Department 100
+successfully added Judge 41 to Department 101
+successfully added Judge 42 to Department 102
+successfully added Judge 43 to Department 107
+successfully added Judge 44 to Department 108
+successfully added Judge 45 to Department 109
+successfully added Judge 46 to Department 100
+successfully added Judge 47 to Department 101
+successfully added Judge 48 to Department 102
+successfully added Judge 49 to Department 103
+successfully added Judge 50 to Department 104
+successfully added Judge 37 to Department 105
+successfully added Lawyer 76 to Department 106
+successfully added Lawyer 77 to Department 107
+successfully added Lawyer 78 to Department 108
+successfully added Lawyer 79 to Department 109
+successfully added Lawyer 80 to Department 100
+successfully added Lawyer 81 to Department 101
+successfully added Lawyer 82 to Department 102
+successfully added Lawyer 83 to Department 103
+successfully added Lawyer 84 to Department 104
+successfully added Lawyer 85 to Department 105
+successfully added Lawyer 86 to Department 106
+successfully added Lawyer 87 to Department 107
+successfully added Lawyer 88 to Department 108
+successfully added Lawyer 89 to Department 109
+failed to add Lawyer 90 to Department 200
+successfully added Lawyer 91 to Department 101
+successfully added Lawyer 92 to Department 102
+successfully added Lawyer 93 to Department 103
+successfully added Lawyer 94 to Department 104
+successfully added Lawyer 95 to Department 105
+successfully added Lawyer 96 to Department 106
+successfully added Lawyer 97 to Department 107
+successfully added Lawyer 98 to Department 108
+successfully added Lawyer 99 to Department 109
+successfully added Lawyer 90 to Department 100
+successfully added Employee 51 to Department 100
+successfully added Employee 52 to Department 101
+successfully added Employee 53 to Department 102
+successfully added Employee 54 to Department 103
+successfully added Employee 55 to Department 104
+successfully added Employee 56 to Department 105
+successfully added Employee 57 to Department 106
+successfully added Employee 58 to Department 107
+successfully added Employee 59 to Department 108
+successfully added Employee 60 to Department 109
+successfully added Employee 61 to Department 100
+successfully added Employee 62 to Department 101
+successfully added Employee 63 to Department 102
+successfully added Employee 64 to Department 103
+successfully added Employee 65 to Department 104
+successfully added Employee 66 to Department 105
+successfully added Employee 67 to Department 106
+successfully added Employee 68 to Department 107
+successfully added Employee 69 to Department 108
+successfully added Employee 70 to Department 109
+successfully added Employee 71 to Department 100
+successfully added Employee 72 to Department 101
+successfully added Employee 73 to Department 102
+successfully added Employee 74 to Department 103
+successfully added Employee 75 to Department 104
+successfully added Employee 51 to Department 105
+successfully added Employee 52 to Department 106
+successfully added Employee 53 to Department 107
+successfully added Employee 54 to Department 108
+successfully added Employee 55 to Department 109
+successfully added Employee 56 to Department 100
+successfully added Employee 57 to Department 101
+successfully added Employee 58 to Department 102
+successfully added Employee 59 to Department 103
+successfully added Employee 60 to Department 104
+successfully added Employee 61 to Department 105
+successfully added Employee 62 to Department 106
+successfully added Employee 51 to Department 107
+successfully added Employee 52 to Department 108
+successfully added Employee 53 to Department 109
+successfully added Employee 54 to Department 100
+successfully added Employee 55 to Department 101
+successfully added Employee 56 to Department 102
+successfully added Employee 57 to Department 103
+successfully added Employee 58 to Department 104
+successfully added Employee 59 to Department 105
+successfully added Employee 60 to Department 106
+successfully added Employee 61 to Department 107
+successfully added Employee 62 to Department 108
+successfully added Employee 63 to Department 109
+successfully added Employee 64 to Department 100
+successfully added Employee 65 to Department 101
+successfully added Employee 66 to Department 102
+successfully added Employee 67 to Department 103
+successfully added Employee 68 to Department 104
+successfully added Employee 69 to Department 105
+successfully added Employee 51 to Department 106
+successfully added Employee 52 to Department 107
+successfully added Employee 53 to Department 108
+successfully added Employee 54 to Department 109
+successfully added Employee 55 to Department 100
+successfully added Employee 56 to Department 101
+successfully added Employee 57 to Department 102
+successfully added Employee 58 to Department 103
+successfully added Employee 59 to Department 104
+successfully added Employee 60 to Department 105
+successfully added Employee 61 to Department 106
+successfully added Employee 62 to Department 107
+successfully added Employee 63 to Department 108
+successfully added Employee 64 to Department 109
+successfully added Employee 65 to Department 100
+successfully added Employee 66 to Department 101
+successfully added Employee 67 to Department 102
+successfully added Employee 68 to Department 103
+successfully added Employee 69 to Department 104
+successfully added Employee 70 to Department 105
+successfully added Employee 71 to Department 106
+successfully added Employee 72 to Department 107
+successfully added Employee 73 to Department 108
+successfully added Employee 74 to Department 109
+successfully added Employee 75 to Department 100
+successfully added witness 520
+successfully added witness 521
+successfully added witness 522
+successfully added witness 523
+successfully added witness 524
+successfully added witness 525
+successfully added witness 526
+successfully added witness 527
+successfully added witness 528
+successfully added witness 529
+successfully added Financial Case f0
+successfully added Financial Case f1
+successfully added Financial Case f2
+successfully added Financial Case f3
+Financial Case details: FinancialCase [Code=f3, Accused=Accused [id =23, FirstName=John, LastName=Henry, BirthDate=Mon Oct 12 00:00:00 IST 1992, Address=5067Kiryat Shmuel, PhoneNumber=+1-551-454-0774x39446, Email=robert82@gmail.com, Gender=F ,job=Mental health nurse], OpenedDate=Sun Jun 19 00:00:00 IDT 2022, CaseType=realEstate, Lawyer=Melissa Velazquez, lossesAmount=15000.75]
+successfully added Financial Case f4
+--------------------------------------------------------------------------------------
+-------------Special properties for the financial case  f4 are -------------
+1)Damaged item : Policy documents
+2)Losses amount : 5000.25
+--------------------------------------------------------------------------------------
+successfully added Criminal Case c5
+successfully added Criminal Case c6
+Criminal Case details: CriminalCase [Code=c6, Accused=Accused [id =25, FirstName=Sharon, LastName=Brooks, BirthDate=Wed Oct 30 00:00:00 IST 1985, Address=32387 Martin Court, PhoneNumber=001-183-214-9882x05975, Email=huffmanmark@hotmail.com, Gender=M ,job=Broadcast presenter], OpenedDate=Sun Mar 10 00:00:00 IST 2024, CaseType=traffic, Lawyer=Traci Douglas, victim=Witness [testimoniesList=[], toString()=id=521, firstName=Sophia, lastName=Brown, birthDate=Mon Oct 20 00:00:00 IST 1997, address=Maple Street, phoneNumber=(411)522-3142, email=sophia.brown@gmail.com, gender=F], crimeScene=Public park crimeTool Crowbar]
+successfully added Criminal Case c7
+successfully added Criminal Case c8
+--------------------------------------------------------------------------------------
+-------------Special properties for the criminal case c8 are -------------
+1)The victim is : Witness [testimoniesList=[], toString()=id=523, firstName=Emma, lastName=Jones, birthDate=Tue Oct 19 00:00:00 IST 1971, address=Pine Blvd, phoneNumber=(411)544-1125, email=emma.jones@outlook.com, gender=F]
+2)The crime scene : Public park
+3)The crime tool : Knife
+--------------------------------------------------------------------------------------
+successfully added Criminal Case c9
+successfully added Family Case m10
+successfully added Family Case m11
+Family Case details: FamilyCase [Code=m11, Accused=Accused [id =16, FirstName=Daryl, LastName=Blackwell, BirthDate=Wed Jun 23 00:00:00 IDT 1999, Address=8961German Colony, PhoneNumber=(591)246-5400x66126, Email=thomaslowe@yahoo.com, Gender=F ,job=Politician's assistant], OpenedDate=Mon May 08 00:00:00 IDT 2023, CaseType=family, Lawyer=Traci Douglas, victim=Witness [testimoniesList=[], toString()=id=526, firstName=William, lastName=Miller, birthDate=Tue Nov 06 00:00:00 IST 2001, address=Willow Path, phoneNumber=(411)577-8890, email=william.miller@hotmail.com, gender=M] relationType Spouses ]
+successfully added Family Case m12
+successfully added Family Case m13
+successfully added Family Case m14
+--------------------------------------------------------------------------------------
+-------------Special properties for the family case  m14 are -------------
+1)The victim is : Witness [testimoniesList=[], toString()=id=529, firstName=Isabella, lastName=Taylor, birthDate=Sun Dec 20 00:00:00 IST 1987, address= Aspen Circle, phoneNumber=(411)500-4511, email=isabella.taylor@yahoo.com, gender=F]
+2)The relation Type : Sibling 
+--------------------------------------------------------------------------------------
+successfully added courtroom 1001
+successfully added courtroom 1002
+successfully added courtroom 1003
+successfully added courtroom 1004
+successfully added courtroom 1005
+successfully added courtroom 1006
+successfully added courtroom 1007
+successfully added courtroom 1008
+successfully added courtroom 1009
+successfully added courtroom 1010
+successfully added courtroom 1011
+successfully added courtroom 1012
+successfully added courtroom 1013
+successfully added courtroom 1014
+successfully added courtroom 1015
+successfully added courtroom 1016
+successfully added courtroom 1017
+successfully added courtroom 1018
+successfully added courtroom 1019
+successfully added meeting 0
+successfully added meeting 1
+failed to add meeting 2
+successfully added meeting 3
+meeting details: Meeting [meetingID=3, meetingDate=Sat Jun 17 00:00:00 IDT 2023, hour=08:00:00, courtroom=Courtroom [courtroomNumber=1004, department=Corporate Law Department], caseID=f3]
+failed to add meeting 4
+successfully added meeting 5
+successfully added meeting 6
+successfully added meeting 7
+successfully added meeting 8
+failed to add meeting 9
+successfully added meeting 10
+meeting details: Meeting [meetingID=10, meetingDate=Mon May 20 00:00:00 IDT 2024, hour=18:00:00, courtroom=Courtroom [courtroomNumber=1018, department=Civil Rights Department], caseID=c7]
+failed to add meeting 11
+failed to add meeting 12
+successfully added meeting 13
+failed to add meeting 14
+successfully added meeting 15
+successfully added meeting 16
+successfully added meeting 17
+successfully added meeting 18
+successfully added meeting 19
+successfully added meeting 20
+failed to add meeting 21
+successfully added meeting 22
+failed to add meeting 23
+failed to add meeting 24
+successfully added meeting 25
+failed to add meeting 26
+successfully added meeting 27
+failed to add meeting 28
+successfully added meeting 29
+successfully added meeting 30
+successfully added meeting 31
+successfully added verdict 0
+successfully added verdict 1
+successfully added verdict 2
+successfully added verdict 3
+successfully added verdict 4
+successfully added verdict 5
+successfully added verdict 6
+successfully added verdict 7
+successfully added verdict 8
+successfully added verdict 9
+successfully added verdict 10
+successfully added verdict 11
+successfully added verdict 12
+successfully added verdict 13
+successfully added verdict 14
+successfully added appeal 0
+appeal details: Appeal [appealID=0, appealSummary=National produce skill trip herself response stock he country like clear guy course., appealDate=Sat Jul 13 00:00:00 IDT 2024, currentVerdict=0, newVerdict=4]
+successfully added appeal 1
+appeal details: Appeal [appealID=1, appealSummary=Contain remember left list attention serious pick ever choose., appealDate=Fri Apr 01 00:00:00 IDT 2022, currentVerdict=2, newVerdict=1]
+successfully added appeal 2
+appeal details: Appeal [appealID=2, appealSummary=Field join drive arrive particularly boy protect organization., appealDate=Wed Feb 19 00:00:00 IST 2020, currentVerdict=5, newVerdict=3]
+successfully added appeal 3
+appeal details: Appeal [appealID=3, appealSummary=Response fall thousand race history result yourself report fire also property party picture build., appealDate=Fri May 20 00:00:00 IDT 2022, currentVerdict=6, newVerdict=11]
+successfully added appeal 4
+successfully added appeal 5
+successfully added document 0
+successfully added document 1
+successfully added document 2
+successfully added document 3
+successfully added document 4
+successfully added document 5
+successfully added document 6
+successfully added document 7
+successfully added document 8
+successfully added document 9
+successfully added document 10
+successfully added document 11
+successfully added document 12
+successfully added document 13
+successfully added document 14
+successfully added document 15
+successfully added document 16
+successfully added document 17
+successfully added document 18
+successfully added document 19
+successfully added document 20
+successfully added document 21
+successfully added document 22
+successfully added document 23
+successfully added witness 500
+successfully added witness 501
+successfully added witness 502
+successfully added witness 503
+successfully added witness 504
+witness details: Witness [testimoniesList=[], toString()=id=504, firstName=Samantha, lastName=Ray, birthDate=Fri Jun 24 00:00:00 IDT 1994, address=3121 Wallace Roads, phoneNumber=001-736-463-3244x9795, email=kevin79@collier.org, gender=F]
+successfully added witness 505
+failed to add witness 500
+successfully added witness 506
+successfully added witness 507
+successfully added witness 508
+successfully added witness 509
+successfully added witness 510
+successfully added witness 511
+successfully added witness 512
+successfully added witness 513
+successfully added Testimony 0
+successfully added Testimony 1
+successfully added Testimony 2
+successfully added Testimony 3
+successfully added Testimony 4
+successfully added Testimony 5
+successfully added Testimony 6
+successfully added Testimony 7
+successfully added Testimony 8
+successfully added Testimony 9
+successfully added Testimony 10
+successfully added Testimony 11
+successfully added Testimony 12
+successfully added Testimony 13
+successfully added Testimony 14
+Testimony details: Testimony [testimonyID=14, caseID=c6, testimonyContent=Reflect identify choose million control., witness=508 James]
+successfully added Testimony 15
+successfully added Testimony 16
+successfully added Testimony 17
+successfully added Testimony 18
+successfully added Testimony 19
+successfully added Testimony 20
+successfully added Testimony 21
+successfully added Testimony 22
+successfully added Testimony 23
+successfully added Testimony 24
+successfully removed Department 100
+failed to remove Department 100
+successfully removed Courtroom 1005
+successfully removed Lawyer 79
+successfully removed Lawyer 80
+successfully removed Judge 26
+successfully removed Judge 27
+successfully removed Judge 28
+successfully removed Judge 29
+successfully removed Judge 30
+successfully removed Employee 51
+successfully removed Employee 52
+successfully removed Employee 53
+successfully removed Document 3
+successfully removed Document 1
+successfully removed Document 4
+successfully removed Document 10
+successfully removed Document 12
+successfully removed Verdict 2
+successfully removed Verdict 5
+successfully removed Verdict 3
+successfully removed Testimony 9
+failed to remove Testimony 9
+successfully removed Testimony 7
+successfully removed Witness 500
+successfully removed Witness 502
+successfully removed Accused 3
+successfully removed Accused 4
+successfully removed Accused 5
+failed to remove Meeting 2
+successfully removed Meeting 22
+failed to remove Case 2
+failed to remove Case 14
+
+*** The courtroom that has the max cases is Courtroom [courtroomNumber=1011, department=Family Law Department]
+
+*** The amount of cases before Date is: 8
+
+*** The accused argued that being judged by the same judge in verdict and appeal is: 
+Accused [id =17, FirstName=Micheal, LastName=Melton, BirthDate=Sat Jan 01 00:00:00 IST 2000, Address=6104 Hadar, PhoneNumber=209.790.2509, Email=powersjessica@hotmail.com, Gender=M ,job="Psychologist]
+
+*** The difference Between The Longest Case And The Shortest one is 15 days.
+
+The Most Experienced Judge is : Judge [id =33, FirstName=Peter, LastName=Collins, BirthDate=Sun Apr 23 00:00:00 IST 1967, Address=662Downtown Haifa, PhoneNumber=+1-499-236-8065x035, Email=roy72@yahoo.com, Gender=MlicenseNumber= 7413, salary=97059.11ExperienceYear=33]
+
+*** The Accused With Max Cases By Lawyers :  
+Accused [id =1, FirstName=Caitlin, LastName=Ritter, BirthDate=Wed Mar 14 00:00:00 IST 2007, Address=32387 Martin Court Suite 700, PhoneNumber=(424)976-9780x5726, Email=hollandanthony@jones-perkins.com, Gender=M ,job="Social research officer]
+
+*** The Witness With The Most Repetitive Words In Testimony is : 
+Witness [testimoniesList=[Testimony [testimonyID=13, caseID=m13, testimonyContent=Term would threat then discover memory much foreign. Suggest sit respond interesting term somebody mother. Remain fact become pattern necessary rule catch., witness=513 John]], toString()=id=513, firstName=John, lastName=Baker, birthDate=Mon Dec 31 00:00:00 IST 1990, address=8648 Price Mountain, phoneNumber=001-750-507-5184x4867, email=charles87@malone.biz, gender=F]
+
+*** Cases with more than three testimonies from witnesses of the same gender : 
+
+FinancialCase [Code=f1, Accused=Accused [id =2, FirstName=Michelle, LastName=Flores, BirthDate=Fri Jul 18 00:00:00 IDT 2014, Address=769 Kiara Alley, PhoneNumber=+1-216-558-8128x2062, Email=thomasscott@yahoo.com, Gender=M ,job="Nurse], OpenedDate=Tue Apr 21 00:00:00 IDT 2020, CaseType=realEstate, Lawyer=Traci Douglas, lossesAmount=25000.5, Verdict=Verdict [verdictID=11, caseID=f1, verdictSummary=Kind leave ever create myself city friend site operation us few so idea., issusedDate=Fri Jun 23 00:00:00 IDT 2023, judge=William Morse]]
+
+
+*** InActive Cases Count By Department ***
+Department number: 106 - Criminal Justice Department, Inctive Cases: 3
+Department number: 101 - Family Law Department, Inctive Cases: 0
+Department number: 108 - Civil Rights Department, Inctive Cases: 3
+Department number: 109 - Real Estate Department, Inctive Cases: 0
+Department number: 103 - Real Estate Department, Inctive Cases: 0
+Department number: 107 - Criminal Justice Department, Inctive Cases: 3
+Department number: 102 - Criminal Justice Department, Inctive Cases: 0
+Department number: 104 - Corporate Law Department, Inctive Cases: 0
+Department number: 105 - Criminal Justice Department, Inctive Cases: 0
+
+*** The suitable lawyer for the case is: Judge [id =39, FirstName=Holly, LastName=Carlson, BirthDate=Fri Jan 22 00:00:00 IST 1988, Address=769 Kiara Alley, PhoneNumber=948-706-0612x0013, Email=charles13@riley.com, Gender=MlicenseNumber= 6464, salary=119244.94ExperienceYear=9]
+
+*** The new manager of the department is: Employee [id =66, FirstName=Daniel, LastName=Williams, BirthDate=Sat Sep 25 00:00:00 IST 1976, Address=8961German Colony, PhoneNumber=374-469-3796x5339, Email=moorecarlos@hotmail.com, Gender=MworkStartDate= Fri Apr 10 00:00:00 IDT 2020, salary=59941.42, position=Manager]
+
+*** Witnesses By Types By Cases ***
+Witness: Witness [testimoniesList=[Testimony [testimonyID=13, caseID=m13, testimonyContent=Term would threat then discover memory much foreign. Suggest sit respond interesting term somebody mother. Remain fact become pattern necessary rule catch., witness=513 John]], toString()=id=513, firstName=John, lastName=Baker, birthDate=Mon Dec 31 00:00:00 IST 1990, address=8648 Price Mountain, phoneNumber=001-750-507-5184x4867, email=charles87@malone.biz, gender=F]
+Case Type: Family Case, Cases: [FamilyCase [Code=m13, Accused=Accused [id =18, FirstName=Emily, LastName=Young, BirthDate=Fri Nov 11 00:00:00 IST 1994, Address=623Carmel Center, PhoneNumber=370-162-5066, Email=cookgary@vargas-jones.biz, Gender=F ,job="Engineer], OpenedDate=Thu Jul 27 00:00:00 IDT 2023, CaseType=family, Lawyer=Melissa Velazquez, victim= relationType Spouses  , Verdict=Verdict [verdictID=4, caseID=m13, verdictSummary=Firm paper attention campaign car Mr be community grow., issusedDate=Thu Mar 28 00:00:00 IST 2024, judge=Douglas Fox]]]
+Witness: Witness [testimoniesList=[], toString()=id=520, firstName=James, lastName=Williams, birthDate=Tue Nov 06 00:00:00 IST 2001, address=Bianca Port, phoneNumber=(411)501-7193x8940, email=rodgersbetty@yahoo.com, gender=F]
+Witness: Witness [testimoniesList=[], toString()=id=521, firstName=Sophia, lastName=Brown, birthDate=Mon Oct 20 00:00:00 IST 1997, address=Maple Street, phoneNumber=(411)522-3142, email=sophia.brown@gmail.com, gender=F]
+Witness: Witness [testimoniesList=[], toString()=id=522, firstName=Liam, lastName=Johnson, birthDate=Sat Jan 27 00:00:00 IST 1990, address=Oak Avenue, phoneNumber=(411)533-2214, email=liam.johnson@hotmail.com, gender=M]
+Witness: Witness [testimoniesList=[], toString()=id=523, firstName=Emma, lastName=Jones, birthDate=Tue Oct 19 00:00:00 IST 1971, address=Pine Blvd, phoneNumber=(411)544-1125, email=emma.jones@outlook.com, gender=F]
+Witness: Witness [testimoniesList=[], toString()=id=524, firstName=Noah, lastName=Smith, birthDate=Fri Jun 24 00:00:00 IDT 1994, address=Elm Road, phoneNumber=(411)555-6789, email=noah.smith@gmail.com, gender=M]
+Witness: Witness [testimoniesList=[], toString()=id=525, firstName=Olivia, lastName=Davis, birthDate=Mon Jan 13 00:00:00 IST 1964, address=Cedar Lane, phoneNumber=(411)566-9012, email=olivia.davis@yahoo.com, gender=F]
+Witness: Witness [testimoniesList=[], toString()=id=526, firstName=William, lastName=Miller, birthDate=Tue Nov 06 00:00:00 IST 2001, address=Willow Path, phoneNumber=(411)577-8890, email=william.miller@hotmail.com, gender=M]
+Witness: Witness [testimoniesList=[Testimony [testimonyID=19, caseID=m12, testimonyContent=Culture win score while young structure society. Your its business she performance., witness=527 Ava]], toString()=id=527, firstName=Ava, lastName=Garcia, birthDate=Thu Sep 10 00:00:00 IDT 1987, address=Birch Close, phoneNumber=(411)588-7741, email=ava.garcia@outlook.com, gender=F]
+Witness: Witness [testimoniesList=[], toString()=id=528, firstName=Mason, lastName=Martinez, birthDate=Fri Nov 08 00:00:00 IST 2002, address=Spruce Drive, phoneNumber=(411)599-6622, email=mason.martinez@gmail.com, gender=M]
+Witness: Witness [testimoniesList=[], toString()=id=529, firstName=Isabella, lastName=Taylor, birthDate=Sun Dec 20 00:00:00 IST 1987, address= Aspen Circle, phoneNumber=(411)500-4511, email=isabella.taylor@yahoo.com, gender=F]
+Witness: Witness [testimoniesList=[Testimony [testimonyID=15, caseID=f2, testimonyContent=So spring everything. Evidence order energy pressure next win., witness=501 James], Testimony [testimonyID=1, caseID=f1, testimonyContent=Clear put young organization president financial. Decide show discover week own black science. Ask popular chance then hope. Town will environmental coach painting., witness=501 James]], toString()=id=501, firstName=James, lastName=Chandler, birthDate=Mon Oct 20 00:00:00 IST 1997, address=472 Andrea Manor, phoneNumber=174.176.5275x70031, email=samanthaholmes@gmail.com, gender=F]
+Case Type: Financial Case, Cases: [FinancialCase [Code=f1, Accused=Accused [id =2, FirstName=Michelle, LastName=Flores, BirthDate=Fri Jul 18 00:00:00 IDT 2014, Address=769 Kiara Alley, PhoneNumber=+1-216-558-8128x2062, Email=thomasscott@yahoo.com, Gender=M ,job="Nurse], OpenedDate=Tue Apr 21 00:00:00 IDT 2020, CaseType=realEstate, Lawyer=Traci Douglas, lossesAmount=25000.5, Verdict=Verdict [verdictID=11, caseID=f1, verdictSummary=Kind leave ever create myself city friend site operation us few so idea., issusedDate=Fri Jun 23 00:00:00 IDT 2023, judge=William Morse]]]
+Witness: Witness [testimoniesList=[Testimony [testimonyID=17, caseID=f0, testimonyContent=Our collection threat safe. Far lose shake up not style. Style point occur sing stuff film.Deep only rock into skill woman open. Body course minute expect tree., witness=503 Alyssa]], toString()=id=503, firstName=Alyssa, lastName=Crawford, birthDate=Tue Oct 19 00:00:00 IST 1971, address=0648 Hawkins Estate, phoneNumber=313-621-4009x4806, email=leemark@payne.com, gender=M]
+Case Type: Financial Case, Cases: [FinancialCase [Code=f0, Accused=Accused [id =1, FirstName=Caitlin, LastName=Ritter, BirthDate=Wed Mar 14 00:00:00 IST 2007, Address=32387 Martin Court Suite 700, PhoneNumber=(424)976-9780x5726, Email=hollandanthony@jones-perkins.com, Gender=M ,job="Social research officer], OpenedDate=Tue Nov 21 00:00:00 IST 2023, CaseType=damages, Lawyer=Sabrina Sanders, lossesAmount=10000.0, Verdict=Verdict [verdictID=14, caseID=f0, verdictSummary=Common develop mind name yet analysis., issusedDate=Fri Jun 02 00:00:00 IDT 2023, judge=Rachel Morgan]]]
+Witness: Witness [testimoniesList=[Testimony [testimonyID=4, caseID=m11, testimonyContent=Father scientist amount factor, witness=504 Samantha], Testimony [testimonyID=3, caseID=f2, testimonyContent=Clear put young organization president financial. Decide show discover week own black science. Ask popular chance then hope. Town will environmental coach painting., witness=504 Samantha], Testimony [testimonyID=18, caseID=f1, testimonyContent=Better instead environment middle course stop. Analysis six born. Experience blood serve because.Can fast hundred standard seven attention. Perhaps dinner spend nice show enough little., witness=504 Samantha]], toString()=id=504, firstName=Samantha, lastName=Ray, birthDate=Fri Jun 24 00:00:00 IDT 1994, address=3121 Wallace Roads, phoneNumber=001-736-463-3244x9795, email=kevin79@collier.org, gender=F]
+Case Type: Family Case, Cases: [FamilyCase [Code=m11, Accused=Accused [id =16, FirstName=Daryl, LastName=Blackwell, BirthDate=Wed Jun 23 00:00:00 IDT 1999, Address=8961German Colony, PhoneNumber=(591)246-5400x66126, Email=thomaslowe@yahoo.com, Gender=F ,job=Politician's assistant], OpenedDate=Mon May 08 00:00:00 IDT 2023, CaseType=family, Lawyer=Traci Douglas, victim= relationType Spouses  , Verdict=Verdict [verdictID=12, caseID=m11, verdictSummary=Cost above laugh better option per image., issusedDate=Mon May 01 00:00:00 IDT 2023, judge=Jessica Walker]]]
+Case Type: Financial Case, Cases: [FinancialCase [Code=f1, Accused=Accused [id =2, FirstName=Michelle, LastName=Flores, BirthDate=Fri Jul 18 00:00:00 IDT 2014, Address=769 Kiara Alley, PhoneNumber=+1-216-558-8128x2062, Email=thomasscott@yahoo.com, Gender=M ,job="Nurse], OpenedDate=Tue Apr 21 00:00:00 IDT 2020, CaseType=realEstate, Lawyer=Traci Douglas, lossesAmount=25000.5, Verdict=Verdict [verdictID=11, caseID=f1, verdictSummary=Kind leave ever create myself city friend site operation us few so idea., issusedDate=Fri Jun 23 00:00:00 IDT 2023, judge=William Morse]]]
+Witness: Witness [testimoniesList=[Testimony [testimonyID=5, caseID=m13, testimonyContent=Stop spring moment bank party. Every several financial I successful first. Reflect identify choose million control., witness=505 Tina]], toString()=id=505, firstName=Tina, lastName=Caldwell, birthDate=Mon Jan 13 00:00:00 IST 1964, address=403 George Plain Suite, phoneNumber=+1-234-357-9727x572, email=bautistabarbara@olson.net, gender=M]
+Case Type: Family Case, Cases: [FamilyCase [Code=m13, Accused=Accused [id =18, FirstName=Emily, LastName=Young, BirthDate=Fri Nov 11 00:00:00 IST 1994, Address=623Carmel Center, PhoneNumber=370-162-5066, Email=cookgary@vargas-jones.biz, Gender=F ,job="Engineer], OpenedDate=Thu Jul 27 00:00:00 IDT 2023, CaseType=family, Lawyer=Melissa Velazquez, victim= relationType Spouses  , Verdict=Verdict [verdictID=4, caseID=m13, verdictSummary=Firm paper attention campaign car Mr be community grow., issusedDate=Thu Mar 28 00:00:00 IST 2024, judge=Douglas Fox]]]
+Witness: Witness [testimoniesList=[Testimony [testimonyID=20, caseID=m11, testimonyContent=Imagine industry exactly catch bank knowledge method.Friend ahead family degree. College technology each however program policy. Fill go police expert lose., witness=506 Stefanie], Testimony [testimonyID=6, caseID=m14, testimonyContent=Father car big need purpose college. Particular idea property stuff determine provide., witness=506 Stefanie]], toString()=id=506, firstName=Stefanie, lastName=Holland, birthDate=Mon Aug 10 00:00:00 IDT 1987, address=20667 Santiago Well, phoneNumber=727.866.7797, email=veronicajackson@gmail.com, gender=M]
+Case Type: Family Case, Cases: [FamilyCase [Code=m11, Accused=Accused [id =16, FirstName=Daryl, LastName=Blackwell, BirthDate=Wed Jun 23 00:00:00 IDT 1999, Address=8961German Colony, PhoneNumber=(591)246-5400x66126, Email=thomaslowe@yahoo.com, Gender=F ,job=Politician's assistant], OpenedDate=Mon May 08 00:00:00 IDT 2023, CaseType=family, Lawyer=Traci Douglas, victim= relationType Spouses  , Verdict=Verdict [verdictID=12, caseID=m11, verdictSummary=Cost above laugh better option per image., issusedDate=Mon May 01 00:00:00 IDT 2023, judge=Jessica Walker]]]
+Witness: Witness [testimoniesList=[Testimony [testimonyID=21, caseID=f1, testimonyContent=Term would threat then discover memory much foreign. Suggest sit respond interesting term somebody mother. Remain fact become pattern necessary rule catch., witness=507 Gina]], toString()=id=507, firstName=Gina, lastName=Ross, birthDate=Sun Jul 09 00:00:00 IDT 2000, address=955 Hines Mills Ap, phoneNumber=001-768-864-1372x175, email=halejason@avila-williams.com, gender=M]
+Case Type: Financial Case, Cases: [FinancialCase [Code=f1, Accused=Accused [id =2, FirstName=Michelle, LastName=Flores, BirthDate=Fri Jul 18 00:00:00 IDT 2014, Address=769 Kiara Alley, PhoneNumber=+1-216-558-8128x2062, Email=thomasscott@yahoo.com, Gender=M ,job="Nurse], OpenedDate=Tue Apr 21 00:00:00 IDT 2020, CaseType=realEstate, Lawyer=Traci Douglas, lossesAmount=25000.5, Verdict=Verdict [verdictID=11, caseID=f1, verdictSummary=Kind leave ever create myself city friend site operation us few so idea., issusedDate=Fri Jun 23 00:00:00 IDT 2023, judge=William Morse]]]
+Witness: Witness [testimoniesList=[Testimony [testimonyID=8, caseID=f1, testimonyContent=Father car big need purpose college. Particular idea property stuff determine provide., witness=508 James], Testimony [testimonyID=14, caseID=c6, testimonyContent=Reflect identify choose million control., witness=508 James]], toString()=id=508, firstName=James, lastName=Middleton, birthDate=Fri Oct 02 00:00:00 IST 1998, address=PSC 107 Box, phoneNumber=(024)507-5355x02011, email=william07@hotmail.com, gender=F]
+Case Type: Financial Case, Cases: [FinancialCase [Code=f1, Accused=Accused [id =2, FirstName=Michelle, LastName=Flores, BirthDate=Fri Jul 18 00:00:00 IDT 2014, Address=769 Kiara Alley, PhoneNumber=+1-216-558-8128x2062, Email=thomasscott@yahoo.com, Gender=M ,job="Nurse], OpenedDate=Tue Apr 21 00:00:00 IDT 2020, CaseType=realEstate, Lawyer=Traci Douglas, lossesAmount=25000.5, Verdict=Verdict [verdictID=11, caseID=f1, verdictSummary=Kind leave ever create myself city friend site operation us few so idea., issusedDate=Fri Jun 23 00:00:00 IDT 2023, judge=William Morse]]]
+Witness: Witness [testimoniesList=[Testimony [testimonyID=23, caseID=c8, testimonyContent=Owner sea region military low. Trip kitchen book reach.Eat ball live pretty. Outside blood mother range and TV. Machine how fill media use instead which. Serve traditional write like understand., witness=509 Jeffery]], toString()=id=509, firstName=Jeffery, lastName=Parsons, birthDate=Thu Oct 19 00:00:00 IST 1995, address=5132 Christensen Manors Apt, phoneNumber=554-619-0638x5654, email=hatfieldfrances@conner.info, gender=M]
+Witness: Witness [testimoniesList=[Testimony [testimonyID=10, caseID=f2, testimonyContent=Should painting court growth girl sit give theory. Activity get stage visit be what. Clear which strategy realize either happy wonder., witness=510 Isaiah], Testimony [testimonyID=24, caseID=m10, testimonyContent=Doctor model various.Today movement turn growth. Happy lot that nice shake.Discover want continue under. Professor mission water study. Always factor woman outside catch others., witness=510 Isaiah]], toString()=id=510, firstName=Isaiah, lastName=Burns, birthDate=Sat Feb 11 00:00:00 IST 1967, address=026 Mary Cape, phoneNumber=(823)470-9779, email=deanjill@gmail.com, gender=M]
+Witness: Witness [testimoniesList=[Testimony [testimonyID=11, caseID=m10, testimonyContent=Network son city. International whether risk off. Affect better military stop gas security., witness=511 Kristin], Testimony [testimonyID=22, caseID=c7, testimonyContent=Name team team beyond else small interview. Radio read detail government think around feeling., witness=511 Kristin]], toString()=id=511, firstName=Kristin, lastName=Ward, birthDate=Fri Nov 11 00:00:00 IST 1983, address=576 Flynn Viaduct A, phoneNumber=(954)847-4762x3285, email=kristathomas@dixon.net, gender=F]
+Case Type: Criminal Case, Cases: [CriminalCase [Code=c7, Accused=Accused [id =8, FirstName=Amy, LastName=Sellers, BirthDate=Sun Jan 12 00:00:00 IST 1997, Address=662Downtown Haifa, PhoneNumber=564.034.0354x178, Email=wjames@mahoney.com, Gender=M ,job="Accountant], OpenedDate=Sun Feb 14 00:00:00 IST 2021, CaseType=criminal, Lawyer=Ashley Castillo, victim=Witness [testimoniesList=[], toString()=id=522, firstName=Liam, lastName=Johnson, birthDate=Sat Jan 27 00:00:00 IST 1990, address=Oak Avenue, phoneNumber=(411)533-2214, email=liam.johnson@hotmail.com, gender=M], crimeScene=Abandoned warehouse crimeTool Hammer, verdict=Verdict [verdictID=13, caseID=c7, verdictSummary=Station ten meeting enough remember act dog impact., issusedDate=Thu Mar 07 00:00:00 IST 2024, judge=Peter Collins]]]
+Witness: Witness [testimoniesList=[Testimony [testimonyID=12, caseID=f1, testimonyContent=Administration difference grow. Magazine weight woman still career research., witness=512 Laura]], toString()=id=512, firstName=Laura, lastName=Hanson, birthDate=Tue Apr 26 00:00:00 IST 1983, address=63793 Charles Falls, phoneNumber=(409)201-9310, email=yvonnewood@gmail.com, gender=F]
+Case Type: Financial Case, Cases: [FinancialCase [Code=f1, Accused=Accused [id =2, FirstName=Michelle, LastName=Flores, BirthDate=Fri Jul 18 00:00:00 IDT 2014, Address=769 Kiara Alley, PhoneNumber=+1-216-558-8128x2062, Email=thomasscott@yahoo.com, Gender=M ,job="Nurse], OpenedDate=Tue Apr 21 00:00:00 IDT 2020, CaseType=realEstate, Lawyer=Traci Douglas, lossesAmount=25000.5, Verdict=Verdict [verdictID=11, caseID=f1, verdictSummary=Kind leave ever create myself city friend site operation us few so idea., issusedDate=Fri Jun 23 00:00:00 IDT 2023, judge=William Morse]]]
+
+*** Meetings By Types By Courtroom ***
+Case Type: Family Case
+Courtroom: 1008, Meetings: [Meeting [meetingID=16, meetingDate=Fri Jul 28 00:00:00 IDT 2023, hour=14:45:00, courtroom=Courtroom [courtroomNumber=1008, department=Civil Rights Department], caseID=m13]]
+Courtroom: 1013, Meetings: [Meeting [meetingID=18, meetingDate=Thu Sep 09 00:00:00 IDT 2021, hour=11:40:00, courtroom=Courtroom [courtroomNumber=1013, department=Real Estate Department], caseID=m14]]
+Courtroom: 1014, Meetings: [Meeting [meetingID=17, meetingDate=Thu Sep 21 00:00:00 IDT 2023, hour=09:00:00, courtroom=Courtroom [courtroomNumber=1014, department=Corporate Law Department], caseID=m11]]
+Courtroom: 1007, Meetings: [Meeting [meetingID=15, meetingDate=Mon Aug 28 00:00:00 IDT 2023, hour=19:00:00, courtroom=Courtroom [courtroomNumber=1007, department=Criminal Justice Department], caseID=m12]]
+Courtroom: 1011, Meetings: [Meeting [meetingID=13, meetingDate=Wed Dec 06 00:00:00 IST 2023, hour=20:00:00, courtroom=Courtroom [courtroomNumber=1011, department=Family Law Department], caseID=m10], Meeting [meetingID=29, meetingDate=Thu Dec 21 00:00:00 IST 2023, hour=11:40:00, courtroom=Courtroom [courtroomNumber=1011, department=Family Law Department], caseID=m14]]
+Courtroom: 1009, Meetings: [Meeting [meetingID=27, meetingDate=Thu Dec 21 00:00:00 IST 2023, hour=14:45:00, courtroom=Courtroom [courtroomNumber=1009, department=Real Estate Department], caseID=m10]]
+Courtroom: 1015, Meetings: [Meeting [meetingID=30, meetingDate=Wed Jun 07 00:00:00 IDT 2023, hour=10:00:00, courtroom=Courtroom [courtroomNumber=1015, department=Criminal Justice Department], caseID=m11]]
+Courtroom: 1018, Meetings: [Meeting [meetingID=20, meetingDate=Wed Dec 21 00:00:00 IST 2022, hour=12:05:00, courtroom=Courtroom [courtroomNumber=1018, department=Civil Rights Department], caseID=m14], Meeting [meetingID=31, meetingDate=Thu Dec 21 00:00:00 IST 2023, hour=12:05:00, courtroom=Courtroom [courtroomNumber=1018, department=Civil Rights Department], caseID=m10]]
+Case Type: Criminal Case
+Courtroom: 1019, Meetings: [Meeting [meetingID=25, meetingDate=Sat Dec 21 00:00:00 IST 2024, hour=18:30:00, courtroom=Courtroom [courtroomNumber=1019, department=Real Estate Department], caseID=c7]]
+Courtroom: 1003, Meetings: [Meeting [meetingID=5, meetingDate=Tue Oct 15 00:00:00 IDT 2024, hour=20:00:00, courtroom=Courtroom [courtroomNumber=1003, department=Real Estate Department], caseID=c5]]
+Courtroom: 1018, Meetings: [Meeting [meetingID=10, meetingDate=Mon May 20 00:00:00 IDT 2024, hour=18:00:00, courtroom=Courtroom [courtroomNumber=1018, department=Civil Rights Department], caseID=c7]]
+Case Type: Financial Case
+Courtroom: 1014, Meetings: [Meeting [meetingID=1, meetingDate=Mon Dec 18 00:00:00 IST 2023, hour=19:45:00, courtroom=Courtroom [courtroomNumber=1014, department=Corporate Law Department], caseID=f1]]
+Courtroom: 1011, Meetings: [Meeting [meetingID=0, meetingDate=Thu Dec 21 00:00:00 IST 2023, hour=10:45:00, courtroom=Courtroom [courtroomNumber=1011, department=Family Law Department], caseID=f0], Meeting [meetingID=6, meetingDate=Thu Dec 21 00:00:00 IST 2023, hour=18:30:00, courtroom=Courtroom [courtroomNumber=1011, department=Family Law Department], caseID=f0], Meeting [meetingID=7, meetingDate=Wed Apr 17 00:00:00 IDT 2024, hour=19:00:00, courtroom=Courtroom [courtroomNumber=1011, department=Family Law Department], caseID=f1], Meeting [meetingID=8, meetingDate=Tue Jun 11 00:00:00 IDT 2024, hour=14:45:00, courtroom=Courtroom [courtroomNumber=1011, department=Family Law Department], caseID=f2], Meeting [meetingID=19, meetingDate=Mon Feb 19 00:00:00 IST 2024, hour=10:00:00, courtroom=Courtroom [courtroomNumber=1011, department=Family Law Department], caseID=f2]]
+Courtroom: 1004, Meetings: [Meeting [meetingID=3, meetingDate=Sat Jun 17 00:00:00 IDT 2023, hour=08:00:00, courtroom=Courtroom [courtroomNumber=1004, department=Corporate Law Department], caseID=f3]]
+
+*** Unique crime tools found at the crime scene: [Crowbar, Knife]
+
+*** Family Cases With Witnesses From Both Sides ***
+Family Case: FamilyCase [Code=m12, Accused=Accused [id =17, FirstName=Micheal, LastName=Melton, BirthDate=Sat Jan 01 00:00:00 IST 2000, Address=6104 Hadar, PhoneNumber=209.790.2509, Email=powersjessica@hotmail.com, Gender=M ,job="Psychologist], OpenedDate=Mon Jul 24 00:00:00 IDT 2023, CaseType=family, Lawyer=Ashley Castillo, victim=Witness [testimoniesList=[Testimony [testimonyID=19, caseID=m12, testimonyContent=Culture win score while young structure society. Your its business she performance., witness=527 Ava]], toString()=id=527, firstName=Ava, lastName=Garcia, birthDate=Thu Sep 10 00:00:00 IDT 1987, address=Birch Close, phoneNumber=(411)588-7741, email=ava.garcia@outlook.com, gender=F] relationType Parent ]
+
+*** Required Document for case c6: Document [code=8, caseID=c9, title=school week, content=development amount speak, issusedDate=Sat Jan 27 00:00:00 IST 2024]
+*** Required Document for case m11: Document [code=19, caseID=m12, title=leave same, content=system despite early, issusedDate=Sun Jun 25 00:00:00 IDT 2023]
+
+*** Required Case for Lawyer 77 is: FinancialCase [Code=f1, Accused=Accused [id =2, FirstName=Michelle, LastName=Flores, BirthDate=Fri Jul 18 00:00:00 IDT 2014, Address=769 Kiara Alley, PhoneNumber=+1-216-558-8128x2062, Email=thomasscott@yahoo.com, Gender=M ,job="Nurse], OpenedDate=Tue Apr 21 00:00:00 IDT 2020, CaseType=realEstate, Lawyer=Traci Douglas, lossesAmount=25000.5, Verdict=Verdict [verdictID=11, caseID=f1, verdictSummary=Kind leave ever create myself city friend site operation us few so idea., issusedDate=Fri Jun 23 00:00:00 IDT 2023, judge=William Morse]]
+*** Required Case for Accused 8 is: CriminalCase [Code=c7, Accused=Accused [id =8, FirstName=Amy, LastName=Sellers, BirthDate=Sun Jan 12 00:00:00 IST 1997, Address=662Downtown Haifa, PhoneNumber=564.034.0354x178, Email=wjames@mahoney.com, Gender=M ,job="Accountant], OpenedDate=Sun Feb 14 00:00:00 IST 2021, CaseType=criminal, Lawyer=Ashley Castillo, victim=Witness [testimoniesList=[], toString()=id=522, firstName=Liam, lastName=Johnson, birthDate=Sat Jan 27 00:00:00 IST 1990, address=Oak Avenue, phoneNumber=(411)533-2214, email=liam.johnson@hotmail.com, gender=M], crimeScene=Abandoned warehouse crimeTool Hammer, verdict=Verdict [verdictID=13, caseID=c7, verdictSummary=Station ten meeting enough remember act dog impact., issusedDate=Thu Mar 07 00:00:00 IST 2024, judge=Peter Collins]]
+
